@@ -1,0 +1,62 @@
+{
+  "llama3.1:8b": {
+    "avg_items": 14.33,
+    "item_stdev": 0.47,
+    "avg_output_chars": 687.7,
+    "avg_accuracy": 4.67,
+    "runs": [
+      {
+        "n_items": 14,
+        "text_len": 642
+      },
+      {
+        "n_items": 14,
+        "text_len": 770
+      },
+      {
+        "n_items": 15,
+        "text_len": 651
+      }
+    ]
+  },
+  "mistral:7b": {
+    "avg_items": 11,
+    "item_stdev": 1.41,
+    "avg_output_chars": 391.7,
+    "avg_accuracy": 4.67,
+    "runs": [
+      {
+        "n_items": 10,
+        "text_len": 378
+      },
+      {
+        "n_items": 13,
+        "text_len": 419
+      },
+      {
+        "n_items": 10,
+        "text_len": 378
+      }
+    ]
+  },
+  "qwen2.5:7b": {
+    "avg_items": 5,
+    "item_stdev": 1.41,
+    "avg_output_chars": 139.7,
+    "avg_accuracy": 4.67,
+    "runs": [
+      {
+        "n_items": 4,
+        "text_len": 122
+      },
+      {
+        "n_items": 4,
+        "text_len": 124
+      },
+      {
+        "n_items": 7,
+        "text_len": 173
+      }
+    ]
+  }
+}

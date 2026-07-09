@@ -1,0 +1,23 @@
+[
+  {
+    "consistency": 5,
+    "completeness": 4,
+    "factual_alignment": 5,
+    "justification": "The summary accurately represents the main points discussed in the source text without contradictions.",
+    "chapter": "Part I: Conceptual Issues"
+  },
+  {
+    "consistency": 5,
+    "completeness": 4,
+    "factual_alignment": 5,
+    "justification": "The summary accurately represents the main points of the source text without contradictions and provides factual information supported by the source.",
+    "chapter": "Part II: Policy Responses"
+  },
+  {
+    "consistency": 5,
+    "completeness": 4,
+    "factual_alignment": 5,
+    "justification": "The summary accurately represents the main points and facts from the source text without contradictions.",
+    "chapter": "Part III: Concluding Remarks"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "llama3.1:8b": {
+    "indicators": {
+      "hdi_value": null,
+      "hdi_rank": null,
+      "life_expectancy_years": null,
+      "expected_years_schooling": null,
+      "mean_years_schooling": null,
+      "gni_per_capita": null,
+      "population": null
+    },
+    "strengths": [
+      "Historically diverse society",
+      "Coexistence of multiple cultures",
+      "Growing economy (2000-2004)",
+      "Improving education system",
+      "Increasing life expectancy",
+      "Reducing poverty rates",
+      "Promoting inter-religious cooperation"
+    ],
+    "challenges": [
+      "Ethnic tensions and conflicts",
+      "Lack of social cohesion",
+      "Economic disparities between regions",
+      "High unemployment rates among youth",
+      "Socio-economic challenges for Roma population",
+      "Gender inequality in education and employment",
+      "Inadequate protection of minority rights"
+    ],
+    "n_strengths": 7,
+    "n_challenges": 7
+  },
+  "mistral:7b": {
+    "indicators": {
+      "hdi_value": null,
+      "hdi_rank": null,
+      "life_expectancy_years": null,
+      "expected_years_schooling": null,
+      "mean_years_schooling": null,
+      "gni_per_capita": null,
+      "population": null
+    },
+    "strengths": [
+      "Diversity of society",
+      "Legal protection of minorities",
+      "Regulations on minority education",
+      "Regional and local self-government",
+      "Political participation"
+    ],
+    "challenges": [
+      "Inter-group relations",
+      "Cultural challenges",
+      "Improving socio-economic status of different groups",
+      "Resolving problems of refugees and IDPs",
+      "Improvement of socio-economic conditions of the Roma"
+    ],
+    "n_strengths": 5,
+    "n_challenges": 5
+  },
+  "qwen2.5:7b": {
+    "indicators": {
+      "hdi_value": null,
+      "hdi_rank": null,
+      "life_expectancy_years": null,
+      "expected_years_schooling": null,
+      "mean_years_schooling": null,
+      "gni_per_capita": null,
+      "population": null
+    },
+    "strengths": [
+      "Diverse society",
+      "Multicultural framework"
+    ],
+    "challenges": [
+      "Social group relations",
+      "Gender inequality"
+    ],
+    "n_strengths": 2,
+    "n_challenges": 2
+  }
+}

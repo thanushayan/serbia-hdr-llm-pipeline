@@ -1,0 +1,23 @@
+[
+  {
+    "relevance": 5,
+    "grounding": 5,
+    "coverage": 4,
+    "justification": "The strengths and challenges listed are directly related to the topics discussed in the Human Development Report for Serbia 2005, focusing on multiculturalism and human development.",
+    "model": "llama3.1:8b"
+  },
+  {
+    "relevance": 5,
+    "grounding": 5,
+    "coverage": 4,
+    "justification": "The text is a Human Development Report on Serbia focusing on multiculturalism, and the strengths and challenges listed directly relate to the report's content and main points",
+    "model": "mistral:7b"
+  },
+  {
+    "relevance": 5,
+    "grounding": 5,
+    "coverage": 4,
+    "justification": "The text is a Human Development Report on Serbia that focuses on multiculturalism and human development, which directly relates to the strengths and challenges mentioned.",
+    "model": "qwen2.5:7b"
+  }
+]
